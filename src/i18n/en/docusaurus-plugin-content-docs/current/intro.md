@@ -4,17 +4,15 @@ sidebar_position: 01
 
 # LabNow Tutorial - Quick Start
 
-## Your Swiss Army Knife for AI & Data Science
+## A platform where people and AI Agents work together
 
-In a nutshell, `LabNow` ( [DockerHub](https://hub.docker.com/u/LabNow/) | [GitHub](https://github.com/LabNow-ai/) ) is an **out-of-box Data Science / AI environment and platform** at your fingertip which you would love 💕.
+`LabNow` ( [DockerHub](https://hub.docker.com/u/LabNow/) | [GitHub](https://github.com/LabNow-ai/) ) is a platform where people and AI Agents work together. It provides ready-to-use, customizable, container-based open-source environments and tools for AI and data science work.
 
 With Docker and `LabNow`, you
 
 - 📦 can start your data science / AI projects with nearly `zero configuration` - LabNow puts everything about installing (latest) packages and configuring environment into standard docker images and sets you free from these tedious work.
 - 🌍 will find your work more `easy-to-reproduce` - LabNow standard images make scientific research or data analysis project as [reproducible pipelines](https://doi.org/10.1038/d41586-018-07196-1) and help you [share your work with others](https://doi.org/10.1038/515151a).
 - 🆙 can easily `scale-up and scale-out` your algorithms and key innovations - LabNow help you move forward smoothly from the development stage to deployment stage by re-using these images to either to provide RESTful APIs or orchestrate map/reduce operations on big data.
-
-![Screenshot of LabNow](https://raw.githubusercontent.com/wiki/LabNow/LabNow-hub/img/LabNow-screenshot.webp "Screenshot of LabNow")
 
 ## What's actually there
 
@@ -26,7 +24,6 @@ With Docker and `LabNow`, you
 - (Multi-tenant) Use it on a server/cluster to host multiple users to exploit hardware resources like GPU.
 - (Deployment/Production) Use it as the base image to host RESTful APIs or work as executors or map/reduce operations.
 
-![LabNow-tech-arch](https://raw.githubusercontent.com/wiki/LabNow/docker-images/img/LabNow-arch.svg)
 
 ## How to use? `1-2-3-GO`🎉
 
@@ -56,8 +53,8 @@ After installing **Docker >= 19.03**, also install both
 
 - Choose a folder on your laptop/server to server as the base directory (e.g.: `/root`, `/User/me`, or `D:/work`). Use an absolute path instead of relative path -- files in this folder are visible in the environment (files outside this folder are not).
 
-- Choose an tag from [LabNow feature matrix](tutorial-basics/labnow-stacks-1-foundation.md) (e.g `full` for your laptop, or `full-cuda` for a Linux server with NVIDIA GPU), depends on what features/moduels do you want.
-Typically, you can choose `full` / `full-cuda` if you have enough disk space and no worry about your network speed.
+- Choose an image from the [foundation stacks](tutorial-basics/labnow-stacks-1-foundation.md), such as `full-stack`. For NVIDIA GPU workloads, see the [GPU stacks](tutorial-basics/labnow-stacks-2-gpu.md), including `full-cuda`.
+Typically, choose `full-stack` for a non-GPU environment or `full-cuda` for an NVIDIA GPU environment; see the linked stack pages for details.
 
 ### 2. Start the container
 
