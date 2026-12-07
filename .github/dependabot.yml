@@ -6,17 +6,21 @@ updates:
     schedule:
       interval: "weekly"
       day: "sunday"
+    groups:
+      all-github-actions:
+        patterns:
+          - "*"
+    cooldown:
+      default-days: 7
 
-  - package-ecosystem: "pip"
+  - package-ecosystem: "npm"
     directory: "/src"
     schedule:
       interval: "weekly"
       day: "sunday"
-    allow:
-      - dependency-type: "direct"
-
-  - package-ecosystem: "docker"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-      day: "sunday"
+    groups:
+      all-npm:
+        patterns:
+          - "*"
+    cooldown:
+      default-days: 7
