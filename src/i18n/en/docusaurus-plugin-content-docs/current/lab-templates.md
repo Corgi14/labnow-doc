@@ -23,7 +23,7 @@ A template determines which tools and services come with your Lab. If you're new
 2. Choose from the compute options available to your account and create the Lab.
 3. Once the Lab is running, go to **My Labs**, open the Lab, and choose **Open** next to the service under **Services**. If the service is stopped, select **Start** first.
 
-When creating an OpenClaw or Hermes Lab, you can select a saved route under **Automatic model access** if the option and a route are available to your account. See [Token Grid](./tokengrid.md) for model setup.
+When creating an OpenClaw or Hermes Lab, you can select a saved route under **Automatic model access** if the option and a route are available to your account. See [TokenGrid](./tokengrid.md) for model setup.
 
 ## Linux Desktop
 

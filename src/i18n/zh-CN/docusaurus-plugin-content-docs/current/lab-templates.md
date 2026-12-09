@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # Lab 模板
 
-模板决定 Lab 预装的工具和服务。第一次使用 LabNow，可以先看[快速入门](./intro.md)。
+模板决定 Lab 预装的工具和服务。第一次使用 LabNow，可以先看[快速开始](./intro.md)。
 
 ## 选择模板
 
@@ -23,7 +23,7 @@ sidebar_position: 2
 2. 从账户可选的算力配置中选择一项，创建 Lab。
 3. Lab 运行后，在 **My Labs** 进入该 Lab，找到**服务管理**中的对应服务并点击**打开**。如果服务已停止，先点击**启动**。
 
-创建 OpenClaw 或 Hermes Lab 时，如果账户可以使用**自动模型访问**且有已保存的可选路由，可以在此选择模型路由。配置方式见 [Token Grid](./tokengrid.md)。
+创建 OpenClaw 或 Hermes Lab 时，如果账户可以使用**自动模型访问**且有已保存的可选路由，可以在此选择模型路由。配置方式见 [TokenGrid](./tokengrid.md)。
 
 ## Linux 桌面
 
